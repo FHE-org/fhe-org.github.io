@@ -23,7 +23,7 @@
   —
   <a href="https://fhe-org.github.io/conferences/conference-2027/contact"><b>Contact</b></a>
   —
-  Sponsor
+  <a href="https://fhe-org.github.io/conferences/conference-2027/sponsor">Sponsor</a>
   —
   Resources
 </p>
