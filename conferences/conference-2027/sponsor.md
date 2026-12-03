@@ -37,8 +37,10 @@
 
 FHE.org 2027 gratefully acknowledges the financial support of <i>(in alphabetical order)</i>:
 
+<span style="padding-right:10px"><a href="https://aws.amazon.com/"><img src="https://github.com/FHE-org/fhe-org.github.io/assets/37557436/5b6eaaaf-d115-41ff-b2da-e3643bb06db1" width="150px"></a></span>
 <span style="padding-right:10px"><a href="#"><img src="https://github.com/user-attachments/assets/5b62ae77-d5e4-40ed-b7e8-d57b7279982b" width="150px"></a></span>
 <span style="padding-right:10px"><a href="https://www.cryptolab.co.kr/en/home/"><img src="https://user-images.githubusercontent.com/5758427/216011474-c46580f9-e239-4582-ad21-7cc091cbff18.png" width="150px"></a></span>
+<span style="padding-right:10px"><a href="https://enveil.com/"><img src="https://github.com/FHE-org/fhe-org.github.io/assets/37557436/87f3007c-1721-490d-98d0-cea5d7e9f9fd" width="150px"></a></span>
 <span style="padding-right:10px"><a href="https://niobiummicrosystems.com/"><img src="https://github.com/user-attachments/assets/62c46490-02de-4964-89e6-cbe3feef7841" width="150px"></a></span>
 <span style="padding-right:10px"><a href="https://zama.ai"><img src="https://user-images.githubusercontent.com/5758427/185637978-55314bc6-ae80-4afd-9010-0c70f8cb963d.png" width="150px"></a></span>
 
