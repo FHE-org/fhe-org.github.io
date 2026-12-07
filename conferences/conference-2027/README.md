@@ -13,7 +13,7 @@
   —
   <a href="https://luma.com/fhe-org-conference-2027-tickets">Register</a>
   —
-  Program
+  <a href="https://fhe-org.github.io/conferences/conference-2027/program">Program</a>
   —
   <a href="https://fhe-org.github.io/conferences/conference-2027/call-for-presentations">Call for presentations</a>
   —
@@ -56,6 +56,19 @@ For updates, make sure to subscribe to the [FHE.org newsletter](https://fheorg.s
 - **2026.08.04:** Call for presentations posted
 - **2026.10.15:** Registrations are now open ([register here](https://luma.com/fhe-org-conference-2027-tickets))
 - **2026.11.01:** The submission server is now closed, 69 submissions were received
+
+## Venue
+
+<p>
+  <a href="https://maps.app.goo.gl/WeheveCvcb798XH57">
+    <b>Bell Harbor International Conference Center</b><br>
+    2211 Alaskan Way, Seattle, WA 98121, USA<br><br>
+  </a>
+</p>
+
+<p>
+  Located on the Seattle waterfront near Pier 66, Bell Harbor International Conference Center is a short walk from the city centre. It is approximately a 12-minute walk from the RWC 2027 venue, the Amazon Meeting Center (2031 7th Ave). The venue is accessible from Seattle-Tacoma International Airport via the Link Light Rail to Westlake Station, followed by a short taxi or rideshare to the waterfront.
+</p>
 
 ## Sponsors
 *Interested in showing your support for FHE research and development through your company? Consider sponsoring this or future conferences just as our [2026 sponsors](https://fhe.org/conferences/conference-2026/sponsor) have. Reach out to us at [contact@fhe.org](mailto:contact@fhe.org).*

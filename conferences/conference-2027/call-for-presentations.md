@@ -13,7 +13,7 @@
   —
   <a href="https://luma.com/fhe-org-conference-2027-tickets">Register</a>
   —
-  Program
+  <a href="https://fhe-org.github.io/conferences/conference-2027/program">Program</a>
   —
   <a href="https://fhe-org.github.io/conferences/conference-2027/call-for-presentations"><b>Call for presentations</b></a>
   —
