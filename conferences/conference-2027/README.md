@@ -59,6 +59,9 @@ For updates, make sure to subscribe to the [FHE.org newsletter](https://fheorg.s
 
 ## Venue
 
+<img width="900" height="600" alt="gallery-Bell-Harbor-Exterior-Rooftop" src="https://github.com/user-attachments/assets/82c9239a-9286-40da-aa40-35c383d400b2" />
+
+
 <p>
   <a href="https://maps.app.goo.gl/WeheveCvcb798XH57">
     <b>Bell Harbor International Conference Center</b><br>
