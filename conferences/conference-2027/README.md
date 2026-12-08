@@ -65,13 +65,11 @@ For updates, make sure to subscribe to the [FHE.org newsletter](https://fheorg.s
 <p>
   <a href="https://maps.app.goo.gl/WeheveCvcb798XH57">
     <b>Bell Harbor International Conference Center</b><br>
-    2211 Alaskan Way, Seattle, WA 98121, USA<br><br>
+    2211 Alaskan Way, Seattle, WA 98121, USA<br>
   </a>
 </p>
 
-<p>
-  Located on the Seattle waterfront near Pier 66, Bell Harbor International Conference Center is a short walk from the city centre. It is approximately a 12-minute walk from the RWC 2027 venue, the Amazon Meeting Center (2031 7th Ave). The venue is accessible from Seattle-Tacoma International Airport via the Link Light Rail to Westlake Station, followed by a short taxi or rideshare to the waterfront.
-</p>
+Located on the Seattle waterfront near Pier 66, Bell Harbor International Conference Center is a short walk from the city centre. It is approximately a 12-minute walk from the RWC 2027 venue, the Amazon Meeting Center (2031 7th Ave). The venue is accessible from Seattle-Tacoma International Airport via the Link Light Rail to Westlake Station, followed by a short taxi or rideshare to the waterfront.
 
 ## Sponsors
 *Interested in showing your support for FHE research and development through your company? Consider sponsoring this or future conferences just as our [2026 sponsors](https://fhe.org/conferences/conference-2026/sponsor) have. Reach out to us at [contact@fhe.org](mailto:contact@fhe.org).*
