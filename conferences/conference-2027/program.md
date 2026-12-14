@@ -66,27 +66,32 @@
   </tr>
 
   <tr>
-    <td width=100px>11:10 AM</td>
+    <td width=100px>10:50 AM</td>
+    <td width=400px>Poster Session 🪧</td>
+  </tr>
+
+  <tr>
+    <td width=100px>11:35 AM</td>
     <td width=400px>Session 2</td>
   </tr>
 
   <tr>
-    <td width=100px>12:00 PM</td>
+    <td width=100px>12:25 PM</td>
     <td width=400px>Lunch 🍽️</td>
   </tr>
 
   <tr>
-    <td width=100px>1:00 PM</td>
+    <td width=100px>1:25 PM</td>
     <td width=400px>Session 3</td>
   </tr>
 
   <tr>
-    <td width=100px>2:15 PM</td>
+    <td width=100px>2:40 PM</td>
     <td width=400px>Break ☕️</td>
   </tr>
 
   <tr>
-    <td width=100px>2:40 PM</td>
+    <td width=100px>3:00 PM</td>
     <td width=400px>Session 4</td>
   </tr>
 
