@@ -43,6 +43,7 @@ FHE.org 2027 gratefully acknowledges the financial support of <i>(in alphabetica
 <span style="padding-right:10px"><a href="https://desilo.ai/"><img src="https://github.com/FHE-org/fhe-org.github.io/assets/37557436/fd3f8a34-c3c3-4f79-ae17-deb2cc93374f" width="150px"></a></span>
 <span style="padding-right:10px"><a href="https://enveil.com/"><img src="https://github.com/FHE-org/fhe-org.github.io/assets/37557436/87f3007c-1721-490d-98d0-cea5d7e9f9fd" width="150px"></a></span>
 <span style="padding-right:10px"><a href="https://niobiummicrosystems.com/"><img src="https://github.com/user-attachments/assets/62c46490-02de-4964-89e6-cbe3feef7841" width="150px"></a></span>
+<span style="padding-right:10px"><a href="https://trailofbits.com/"><img src="https://github.com/user-attachments/assets/0b1dcd74-41e0-4d74-bb1b-2ca3f0877eef" width="150px"></a></span>
 <span style="padding-right:10px"><a href="https://zama.ai"><img src="https://user-images.githubusercontent.com/5758427/185637978-55314bc6-ae80-4afd-9010-0c70f8cb963d.png" width="150px"></a></span>
 
 <br><br>
