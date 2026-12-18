@@ -102,3 +102,51 @@
 
 </table>
 </center>
+
+## Accepted Talks
+
+| **Title** | **Authors** |
+| --- | --- |
+| Packing, Precision, and Practice: SIMD Large-Integer FHE from Cyclotomic Subfields | Chris Peikert and Simon Pohmann |
+| How (not) to Switch FHE Schemes: Framework and Attacks in the IND-CPA-D Model | Giacomo Santato and Riccardo Zanotto |
+| Verifiable Computation on Encrypted Data from Homomorphic Encryption over Random Encodings | Jiayi Kang, Erik Pohle and Jannik Spiessens |
+| Perseus: An Open Python Library for Encrypted Model Inference | Alessandro Zirilli, Davide Marincione, Evgenios M. Kornaropoulos, Giuseppe Ateniese and Emanuele Rodolà |
+| From PyTorch to GPU: Compiling Encrypted Inference for CKKS | Michiel Van Beirendonck, Aikata Aikata, Jean-Philippe Bossuat, David De Troch, Marc Desgroseilliers, Can Elgezen, Robin Geelen, Bence Mali, Henri Vermeersch, Ahmet Can Mert, Alexander Viand and Ingrid Verbauwhede |
+| Multimodal Clinical Trial Matching with CKKS: Lessons on Leakage, Key Custody, and Precision | Garam Lee, Brian Kunzang, Masha Bondarenko and Jae Ho Sohn |
+| Memory-Efficient Bootstrapping in Fully Homomorphic Encryption for Matrix Arithmetic | Yeongmin Lee and Yongwoo Lee |
+| TUTTI: Parallel CKKS Bootstrapping in under 3 ms on CPU | Robin Köstler and Antonio Guimarães |
+| End-to-End Framework for Maliciously Secure Threshold Homomorphic Encryption | Jinyeong Seo, Intak Hwang and Yongsoo Song |
+| Verifiable CryptoNets: Proving Neural-Network Inference on Encrypted Data | Ignacio Cascudo, Anamaria Costache, Daniele Cozzo, Adrien Dubois, Dario Fiore, Antonio Guimarães and Eduardo Soria-Vazquez |
+
+## Accepted Posters
+
+| Title | Authors |
+| --- | --- |
+| Fully Homomorphic Encryption for Small Batches of Complex Numbers | Jules Dumezy |
+| PRISM: Privacy-Preserving Cross-Bank Anti-Money Laundering System with Fully Homomorphic Encryption | Po-Yu Tseng, Wei-Ke Chu, Kuan-Lei Wu and Shih-Wei Liao |
+| Write Once, Accelerate Anywhere: Benchmarking TFHE Hardware through HEIR | Wouter Legiest |
+| Cache Me If You Can: Compressing TFHE Evaluation Keys for Faster Bootstrapping | Loris Bergerat, Mathieu Ballandras and Benjamin R. Curtis |
+| Rigel: Secure and Parallel Encrypted Neural-Network Inference | Johannes Unruh and Michael Felderer |
+| Bridging Matrix- and Vector-Native Approximate FHE: Conversion and Direct Matrix--Vector Evaluation | Youngjin Choi, Jungho Moon, Byoungwoo Yoon, Young-Sik Kim and Yongwoo Lee |
+| FHE-based Multi-Sensor Kalman Fusion | Sergi Rovira and Chiara Marcolla |
+| When Sharing a Bootstrapping Is Not Enough: Low-Noise Multi-Value Bootstrapping for FHE Toolchains | Olivier Bernard, Nolan Carouge, Marc Joye, Jean-Baptiste Orfila and Samuel Tap |
+| Client-Side Decision Support for CKKS Parameter Selection in Encrypted ML Inference | Jonathan Rueffer |
+| Poulpy -- An End-to-End Layered FHE Stack Built Around the Bivariate Torus Representation | Jean-Philippe Bossuat and Jules Dumezy |
+| Encrypted Database Search in Practice: From a Face Recognition Protocol to 20M Record Benchmarks | Gabrielle De Micheli, Akshath Mahajan, Brandon Reagen, Henrique Ogawa and Geovandro Pereira |
+| FHE for SIMD Arithmetic Logic Units over Large Integers with O(1) Bootstrapping | Yuchen Wei, Kaisheng Ma, Mingyu Gao and Hongren Zheng |
+| ATLAS: Automated Approximation of Transformers for Efficient Homomorphic Inference in One Hour | Jianhang Xie, Sicheng Tan, Vishnu Naresh Boddeti and Zhichao Lu |
+| Practical Demonstrations of Fully Homomorphic Encryption using the Ren Library | Li Xuan Tan, Michael Chu, Lucy Epstein, Brian Liu, Albert Ni and Luke Robitaille |
+| Belfort eML: A Deployment Platform for Encrypted AI | Michiel Van Beirendonck, David De Troch, Filipe Albanio, Samuel Berton, Marc Desgroseilliers, Furkan Turan, Bram Van den Bosch and Alexander Viand |
+| Journeys in FHE education | Eric Stubley |
+| On the CCA security properties (and more) of anew variant of Paillier-ElGamal | Jean Vacher, Renaud Sirdey and Duong Hieu Phan |
+| CIPHERMESH: Mixing Bootstrapping Designs Inside Every Layer for Faster Encrypted Inference | Mayank Kabra, Harshita Gupta, Phillip Widdowson and Onur Mutlu |
+| FHE-GNN Benchmark: An Industry Use Case level benchmark to drive FHE deployment | Adhiraj Saxena |
+| Privacy-Preserving Transformer Inference using Homomorphic Encryption | Seyda Nur Guzelhan, Lohit Daksha, Carlos Agulló-Domingo, Gilbert Jonatan, John Kim, José L. Abellán, David Kaeli and Ajay Joshi |
+| Efficient Matrix Inversion in Fully Homomorphic Encryption | Heesoo Lee, Min-Wook Jeong, Jina Choi, Young-Sik Kim and Yongwoo Lee |
+| Cerium: Running Terabyte-Scale FHE on GPU | Siddharth Jayashankar |
+| GBFV Meets CKKS: Bootstrapping and Logical Operations | Jaehyung Kim |
+| Memory-Efficient BSGS for GPU-Accelerated Spectral Centrality over Encrypted Distributed Graphs | Claire Guichemerre, Tristan Allard, Amelie Chi Zhou and Marc-Olivier Killijian |
+| ESTA: Efficient and Scalable TFHE Hardware Acceleration | Valentin Reyes Häusler, Gabriel Ott, Aruna Jayasena and Andreas Peter |
+| Gentry--Lee-friendly NTT | Deokhwa Hong, Inhyuck Choi and Yongwoo Lee |
+| Mímir: Stateless Private Approximate Nearest Neighbor Search over Dynamic Text Databases | Emma Munisamy, Gökberk Erdoğan and Kamil Kluczniak |
+
